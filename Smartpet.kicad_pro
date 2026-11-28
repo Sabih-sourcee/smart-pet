@@ -546,7 +546,7 @@
       "netlist": "",
       "plot": "gerbers/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "Smartpet.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
